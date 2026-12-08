@@ -212,8 +212,9 @@ AMD 平台：
 | Polaris (GCN4) | RX 460/470/480/570/580/590 | **最稳**，免驱 |
 | Vega (GCN5) | Vega 56/64/FE、Radeon VII | 免驱 |
 | RDNA1 (Navi 10) | RX 5500/5600/5700 | 免驱，需 `agdpmod=pikera` |
-| RDNA2 (Navi 21/23) | RX 6600/6600XT、6800/6900 全系 | 免驱；6600 需 12.1 Beta+ |
-| RDNA2 (Navi 22) | RX 6700/6750XT/6650XT | 非原生，仿冒 ID 或 `NootRX` |
+| RDNA2 (Navi 21) | RX 6800/6800XT/6900XT（6950XT 需仿冒 6900XT 或用 `NootRX`） | 免驱，Big Sur 11.4+ |
+| RDNA2 (Navi 23) | RX 6600/6600XT（6650XT 需仿冒 6600XT） | 免驱，Monterey 12.1+ |
+| RDNA2 (Navi 22) | RX 6700/6700XT/6750/6750XT | 非原生，需 `NootRX` |
 | GCN 1.0~3.0 | HD 7000、R9 200 | 需刷 BIOS 或仿冒 ID |
 | **Navi 24** | **RX 6400/6500XT** | **无解**，系统级核心屏蔽 |
 | **RDNA3** | **RX 7600/7700XT/7800XT/7900** | **无解**，苹果未开发驱动 |
@@ -972,7 +973,9 @@ Base64: BwCbPg==
 | 情况 | 方案 |
 |---|---|
 | 原生免驱（Polaris / Vega / RDNA1 / RDNA2 Navi21/23） | 只用 `WhateverGreen` |
-| RX 6700/6750XT/6650XT（Navi22） | `NootRX`，**必须移除 WhateverGreen** |
+| RX 6700/6750 系列（Navi22） | `NootRX`，**必须移除 WhateverGreen** |
+| RX 6650XT（Navi23） | 仿冒 `6600 XT`，或 `NootRX` |
+| RX 6950XT（Navi21） | 仿冒 `6900 XT`，或 `NootRX` |
 | RX 6400/6500XT（Navi24）、RDNA3 | 无解，换卡 |
 | 老 GCN 或需仿冒 | `SSDT-GPU-SPOOF` / 仿冒 device-id |
 
@@ -1149,7 +1152,9 @@ Iris Xe（Tiger Lake）、UHD 730/750/770（Alder/Raptor Lake）长期是空白�
 | UHD 630（8~10 代） | WhateverGreen + `ig-platform-id` | 最新 | `igfxfw=2` / `igfxonln=1` |
 | Iris Xe / UHD 770 | WhateverXe + Graphics pkg | 最新 | `-allow3d -disablegfxfirmware` |
 | RX 580 / 5700XT / 6600~6900 | WhateverGreen | 最新 | `agdpmod=pikera`（Navi 系） |
-| RX 6700/6750/6500XT | NootRX 或仿冒 ID | 最新 | 移除 WhateverGreen |
+| RX 6700/6750（Navi22） | NootRX | 最新 | 移除 WhateverGreen |
+| RX 6650XT（Navi23） | 仿冒 6600 XT 或 NootRX | 最新 | — |
+| RX 6950XT（Navi21） | 仿冒 6900 XT 或 NootRX | 最新 | — |
 | Vega APU 核显 | NootedRed | 最新 | 移除 WhateverGreen、VRAM≥1GB |
 | GTX 680/780 / GT 740 | 原生 + OCLP-Mod | 26 以内 | SIP 放宽 |
 | GTX 1060/1080 | OCLP-Mod（无 Metal） | 26 以内 | 仅亮机 |
@@ -2339,7 +2344,7 @@ Misc → Boot
 | AppleALC | 声卡（含 layout-id 支持列表） | https://github.com/acidanthera/AppleALC |
 | NVMeFix | NVMe 电源管理 | https://github.com/acidanthera/NVMeFix |
 | BrcmPatchRAM | 博通蓝牙/无线补丁（含 BlueToolFixup） | https://github.com/acidanthera/BrcmPatchRAM |
-| NootRX | RX 6700/6750/6650 XT | https://github.com/ChefKissInc/NootRX |
+| NootRX | RX 6700/6750 系列（Navi22）、6650 XT（Navi23）、6950 XT（Navi21） | https://github.com/ChefKissInc/NootRX |
 | itlwm / HeliPort | Intel 无线 | https://github.com/OpenIntelWireless/itlwm |
 | OC-little | SSDT 补丁合集与模板 | https://github.com/daliansky/OC-little |
 | **NullMoth NVIDIA Driver** | **GTX 16 / RTX 20~50 的 Metal 驱动** | https://github.com/nullmoth/nvidia-macos-driver |

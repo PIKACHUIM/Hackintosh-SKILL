@@ -66,7 +66,7 @@
 | AppleALC | 声卡（含 layout-id 支持列表） | https://github.com/acidanthera/AppleALC |
 | NVMeFix | NVMe 电源管理 | https://github.com/acidanthera/NVMeFix |
 | BrcmPatchRAM | 博通蓝牙/无线补丁（含 BlueToolFixup） | https://github.com/acidanthera/BrcmPatchRAM |
-| NootRX | RX 6700/6750/6650/6400/6500 XT | https://github.com/ChefKissInc/NootRX |
+| NootRX | RX 6700/6750/6650/6950 XT | https://github.com/ChefKissInc/NootRX |
 | itlwm / HeliPort | Intel 无线 | https://github.com/OpenIntelWireless/itlwm |
 | OC-little | SSDT 补丁合集与模板 | https://github.com/daliansky/OC-little |
 | **NullMoth NVIDIA Driver** | **GTX 16 / RTX 20~50 的 Metal 驱动** | https://github.com/nullmoth/nvidia-macos-driver |

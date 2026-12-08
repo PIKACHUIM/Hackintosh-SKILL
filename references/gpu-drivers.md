@@ -137,7 +137,10 @@ Base64: BwCbPg==
 | 情况 | 方案 |
 |---|---|
 | 原生免驱（Polaris / Vega / RDNA1 / RDNA2 Navi21/23） | 只用 `WhateverGreen` |
-| RX 6700/6750XT/6650XT（Navi22）、6400/6500XT（Navi24） | `NootRX`，**必须移除 WhateverGreen** |
+| RX 6700/6750 系列（Navi22） | `NootRX`，**必须移除 WhateverGreen** |
+| RX 6650XT（Navi23） | 仿冒 `6600 XT`，或 `NootRX` |
+| RX 6950XT（Navi21） | 仿冒 `6900 XT`，或 `NootRX` |
+| RX 6400/6500XT（Navi24）、RDNA3 | 无解，换卡 |
 | 老 GCN 或需仿冒 | `SSDT-GPU-SPOOF` / 仿冒 device-id |
 
 Navi 系（RX 5500/5600/5700/6600/6800/6900）必须加 `agdpmod=pikera`，否则进系统黑屏。微星 Navi 卡若仍黑屏，加 `Kernel → Patch` 的 Navi VBIOS bug 补丁：
@@ -331,7 +334,9 @@ Iris Xe（Tiger Lake）、UHD 730/750/770（Alder/Raptor Lake）长期是空白�
 | UHD 630（8~10 代） | WhateverGreen + `ig-platform-id` | 最新 | `igfxfw=2` / `igfxonln=1` |
 | Iris Xe / UHD 770 | WhateverXe + Graphics pkg | 最新 | `-allow3d -disablegfxfirmware` |
 | RX 580 / 5700XT / 6600~6900 | WhateverGreen | 最新 | `agdpmod=pikera`（Navi 系） |
-| RX 6700/6750/6500XT | NootRX 或仿冒 ID | 最新 | 移除 WhateverGreen |
+| RX 6700/6750（Navi22） | NootRX | 最新 | 移除 WhateverGreen |
+| RX 6650XT（Navi23） | 仿冒 6600 XT 或 NootRX | 最新 | — |
+| RX 6950XT（Navi21） | 仿冒 6900 XT 或 NootRX | 最新 | — |
 | Vega APU 核显 | NootedRed | 最新 | 移除 WhateverGreen、VRAM≥1GB |
 | GTX 680/780 / GT 740 | 原生 + OCLP-Mod | 26 以内 | SIP 放宽 |
 | GTX 1060/1080 | OCLP-Mod（无 Metal） | 26 以内 | 仅亮机 |

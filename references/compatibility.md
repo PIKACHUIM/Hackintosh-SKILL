@@ -99,8 +99,9 @@
 | Polaris (GCN4) | RX 460/470/480/570/580/590 | **最稳**，免驱 |
 | Vega (GCN5) | Vega 56/64/FE、Radeon VII | 免驱 |
 | RDNA1 (Navi 10) | RX 5500/5600/5700 | 免驱，需 `agdpmod=pikera` |
-| RDNA2 (Navi 21/23) | RX 6600/6600XT、6800/6900 全系 | 免驱；6600 需 12.1 Beta+ |
-| RDNA2 (Navi 22) | RX 6700/6750XT/6650XT | 非原生，仿冒 ID 或 `NootRX` |
+| RDNA2 (Navi 21) | RX 6800/6800XT/6900XT（6950XT 需仿冒 6900XT 或用 `NootRX`） | 免驱，Big Sur 11.4+ |
+| RDNA2 (Navi 23) | RX 6600/6600XT（6650XT 需仿冒 6600XT） | 免驱，Monterey 12.1+ |
+| RDNA2 (Navi 22) | RX 6700/6700XT/6750/6750XT | 非原生，需 `NootRX` |
 | GCN 1.0~3.0 | HD 7000、R9 200 | 需刷 BIOS 或仿冒 ID |
 | **Navi 24** | **RX 6400/6500XT** | **无解**，系统级核心屏蔽 |
 | **RDNA3** | **RX 7600/7700XT/7800XT/7900** | **无解**，苹果未开发驱动 |
